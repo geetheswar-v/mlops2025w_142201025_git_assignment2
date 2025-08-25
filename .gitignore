@@ -1,0 +1,7 @@
+*.log
+temp/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
